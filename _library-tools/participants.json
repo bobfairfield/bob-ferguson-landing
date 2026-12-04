@@ -512,5 +512,23 @@
    "files": true,
    "prefix": "Mary_Williams"
   }
+ },
+ {
+  "slug": "charlene-fike",
+  "display_name": "Charlene Fike",
+  "first": "Charlene",
+  "email": "charlene.fike@gmail.com",
+  "landing_url": "https://bobfairfield.github.io/charlene-fike-landing/",
+  "short_slug": "charlene",
+  "onscreen_url": "bobfergusonlongevity.com/go/charlene",
+  "link_text": "bobfergusonlongevity.com/go/charlene",
+  "link_url": "https://bobfergusonlongevity.com/go/charlene",
+  "article_base": "https://bobfairfield.github.io/charlene-fike-landing/",
+  "video_base": "https://bobfairfield.github.io/charlene-fike-landing/library-videos/",
+  "drive": {
+   "article_base": "https://bobfairfield.github.io/charlene-fike-landing/",
+   "files": true,
+   "prefix": "Charlene_Fike"
+  }
  }
 ]
